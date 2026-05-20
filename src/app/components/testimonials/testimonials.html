@@ -1,0 +1,31 @@
+<section class="testimonials" id="testimonios">
+  <div class="container">
+    <div class="testimonials__header">
+      <span class="section-label">Testimonios</span>
+      <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+      <p class="section-subtitle">
+        Más de 500 clientes han confiado en nosotros para sus momentos más especiales.
+      </p>
+    </div>
+
+    <div class="testimonials__grid">
+      @for (t of testimonials; track t.name) {
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">
+            @for (s of [1,2,3,4,5]; track s) {
+              <span>★</span>
+            }
+          </div>
+          <blockquote>{{ t.quote }}</blockquote>
+          <div class="testimonial-card__author">
+            <img [src]="t.avatar" [alt]="t.name" loading="lazy" />
+            <div>
+              <strong>{{ t.name }}</strong>
+              <span>{{ t.role }}</span>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

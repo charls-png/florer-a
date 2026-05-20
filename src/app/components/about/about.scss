@@ -1,0 +1,124 @@
+.about {
+  background: var(--color-white);
+
+  &__inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  &__images {
+    position: relative;
+    height: 560px;
+  }
+
+  &__img {
+    border-radius: var(--radius-lg);
+    object-fit: cover;
+    box-shadow: var(--shadow-medium);
+
+    &--main {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 78%;
+      height: 76%;
+    }
+
+    &--secondary {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 52%;
+      height: 52%;
+      border: 6px solid var(--color-white);
+    }
+  }
+
+  &__pill {
+    position: absolute;
+    top: 60%;
+    left: -20px;
+    background: var(--color-primary);
+    color: var(--color-white);
+    padding: 16px 22px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-medium);
+    display: flex;
+    flex-direction: column;
+    z-index: 2;
+
+    strong {
+      font-family: var(--font-heading);
+      font-size: 1.3rem;
+      line-height: 1;
+    }
+
+    span {
+      font-size: 0.75rem;
+      opacity: 0.9;
+      margin-top: 4px;
+    }
+  }
+
+  &__content {
+    p {
+      color: var(--color-gray);
+      line-height: 1.8;
+      margin-bottom: 18px;
+      font-size: 1.05rem;
+    }
+  }
+
+  &__features {
+    list-style: none;
+    margin: 32px 0 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+
+    li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .feat-icon {
+      font-size: 1.5rem;
+      line-height: 1;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    strong {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--color-dark);
+      margin-bottom: 2px;
+    }
+
+    span {
+      font-size: 0.85rem;
+      color: var(--color-gray);
+      line-height: 1.5;
+    }
+  }
+}
+
+@media (max-width: 900px) {
+  .about {
+    &__inner {
+      grid-template-columns: 1fr;
+      gap: 48px;
+    }
+
+    &__images { height: 400px; }
+    &__pill { left: 8px; }
+  }
+}
+
+@media (max-width: 480px) {
+  .about__features { grid-template-columns: 1fr; }
+}

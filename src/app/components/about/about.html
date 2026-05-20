@@ -1,0 +1,51 @@
+<section class="about" id="nosotros">
+  <div class="container about__inner">
+    <div class="about__images">
+      <img
+        src="https://images.unsplash.com/photo-1516912481808-3406841bd33c?w=700&q=85&auto=format&fit=crop"
+        alt="Floristería interior"
+        class="about__img about__img--main"
+        loading="lazy"
+      />
+      <img
+        src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=85&auto=format&fit=crop"
+        alt="Preparando arreglo floral"
+        class="about__img about__img--secondary"
+        loading="lazy"
+      />
+      <div class="about__pill">
+        <strong>Desde 2014</strong>
+        <span>con amor y dedicación</span>
+      </div>
+    </div>
+
+    <div class="about__content">
+      <span class="section-label">Nuestra historia</span>
+      <h2 class="section-title">Una pasión convertida en arte floral</h2>
+      <p>
+        Nacimos de la convicción de que las flores tienen el poder de transformar momentos.
+        Lo que comenzó como un pequeño taller familiar se ha convertido en la floristería
+        de confianza de cientos de familias y empresas.
+      </p>
+      <p>
+        Cada pieza que creamos lleva el cuidado artesanal de nuestro equipo: seleccionamos
+        personalmente las flores más frescas del mercado cada mañana para garantizar
+        arreglos vibrantes que duran.
+      </p>
+
+      <ul class="about__features">
+        @for (feat of features; track feat.text) {
+          <li>
+            <span class="feat-icon">{{ feat.icon }}</span>
+            <div>
+              <strong>{{ feat.title }}</strong>
+              <span>{{ feat.text }}</span>
+            </div>
+          </li>
+        }
+      </ul>
+
+      <a href="#contacto" class="btn-primary">Conoce nuestro equipo</a>
+    </div>
+  </div>
+</section>

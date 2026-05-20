@@ -1,0 +1,29 @@
+<section class="services" id="servicios">
+  <div class="container">
+    <div class="services__header">
+      <span class="section-label">Lo que ofrecemos</span>
+      <h2 class="section-title">Nuestros Servicios</h2>
+      <p class="section-subtitle">
+        Desde ramos sencillos hasta decoraciones de gran evento,
+        cada arreglo se elabora con dedicación y flores de la más alta calidad.
+      </p>
+    </div>
+
+    <div class="services__grid">
+      @for (service of services; track service.id) {
+        <div class="service-card">
+          <div class="service-card__icon">{{ service.icon }}</div>
+          <img [src]="service.image" [alt]="service.title" class="service-card__img" loading="lazy" />
+          <div class="service-card__body">
+            <h3>{{ service.title }}</h3>
+            <p>{{ service.description }}</p>
+            <a href="#contacto" class="service-card__link">
+              Solicitar
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
